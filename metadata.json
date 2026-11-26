@@ -1,0 +1,6 @@
+{
+  "name": "AegisDorm — University Hostel Management System",
+  "description": "Full-stack college and university hostel management platform with role-based dashboards, atomic room and bed allocation, fee billing, complaint workflows, visitor tracking, attendance, and real-time notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
